@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1",
+    "label": "staring form",
+    "middleText": "$299",
+    "emoji": "💳",
+    "subText": "for 30day"
+  },
+  {
+    "id": "2",
+    "label": "Reach",
+    "middleText": "2,700,000+",
+    "emoji": "🚀",
+    "subText": "remote workers/mo"
+  },
+  {
+    "id": "3",
+    "label": "Distributed on the",
+    "logo": {
+      "src": "/src/assets/images/logo_google.png",
+      "alt": "logo google",
+      "text": "Google for Jobs"
+    },
+    "subText": "recruitment network"
+  },
+  {
+    "id": "4",
+    "label": "Rated",
+    "stars": {
+      "count": 5,
+      "src": "/src/assets/images/emoji-star.webp",
+      "alt": "emoji star"
+    },
+    "subText": "Customer rating 9.0 | 60,259 reviews"
+  },
+  {
+    "id": "5",
+    "label": "Emailed to",
+    "logo": {
+      "src": "/src/assets/images/mail.gif",
+      "alt": "logo mail",
+      "text": "2,309,500"
+    },
+    "subText": "remote job seekers"
+  },
+  {
+    "id": "6",
+    "label": "Crossposted to",
+    "middleText": "240 job boards",
+    "emoji": "✨",
+    "subText": "that currently use our API",
+    "subLink": {
+      "text": "our API",
+      "href": "#"
+    }
+  },
+  {
+    "id": "7",
+    "label": "Guaranteed",
+    "middleText": "200+ [Apply] clicks",
+    "emoji": "🎡",
+    "subText": "or we auto bump it for free"
+  }
+  
+]

@@ -1,0 +1,155 @@
+[
+  {
+    "type": "card ad",
+    "title": "Nomad Insurance by SafetyWing",
+    "description": "Global health coverage for remote workers and nomads",
+    "image": "/src/assets/images/safetywing.png"
+  },
+  {
+    "title": "Junior Crypto Analyst & Trader",
+    "company": "ELEMENTAL TERRA",
+    "location": "🌏 Worldwide",
+    "salary": "💰 $50k - $70k",
+    "type": "⏰ Part time",
+    "image": "/src/assets/images/411146d409f98330f3d14b53f47a3c911770038762.webp",
+    "verified": true,
+    "tags": ["Other", "Crypto", "Finance"],
+    "duration": "19d",
+    "color": "blue",
+    "className": "job-card hover-blue"
+  },
+  {
+    "title": "STILL HIRING Virtual Assistant",
+    "company": "Best Estimate Pro",
+    "location": "🇺🇸 United States",
+    "salary": "💰 $90k - $140k",
+    "image": "/src/assets/images/22d6936196519506880c40a35e5ee3c51770290763-removebg-preview.png",
+    "tags": ["Sales", "Marketing", "Admin"],
+    "duration": "27d",
+    "color": "yellow",
+    "className": "job-card-yellow job-card"
+  },
+  {
+    "title": "Senior Marketing Manager Paid Ads",
+    "company": "Acebet.com",
+    "location": "🌏 Worldwide",
+    "salary": "💰 $200k - $500k",
+    "image": "/src/assets/images/c0322183e950e529a59614ca2634572c1768763503.webp",
+    "tags": ["Marketing"],
+    "duration": "4d",
+    "color": "yellow",
+    "className": "job-card-yellow job-card"
+  },
+  {
+    "title": "Software Engineer C 🎈",
+    "company": "Octo Horizon",
+    "location": "🌏 Worldwide",
+    "salary": "💰 $120k - $180k",
+    "image": "/src/assets/images/86e563e5b9ded60b08c253a57f55d8ce1761301699.webp",
+    "tags": ["Engineering", " Technical", "Cloud"],
+    "duration": "19d",
+    "color": "yellow",
+    "className": "job-card-yellow job-card"
+  },
+  {
+    "title": "Talent Acquisition Partner",
+    "company": "vCluster Labs",
+    "new": true,
+    "location": "Munich",
+    "salary": "💰 Upgrade to Premium to see...",
+    "image": "/src/assets/images/d41d8cd98f00b204e9800998ecf8427e1771660807.webp",
+    "tags": ["Consultant", "Architect", "Technical"],
+    "duration": "34m",
+    "color": "white",
+    "className": "job-card-white job-card"
+  },
+  {
+    "title": "Vice President of Engagement Transformation",
+    "company": "Solera Health",
+    "new": true,
+    "location": "🌏 Probably worldwide",
+    "salary": "💰 Upgrade to Premium to see...",
+    "image": "/src/assets/images/d41d8cd98f00b204e9800998ecf8427e1771632082.webp",
+    "tags": ["Architect", " Growth", "Lader"],
+    "duration": "12h",
+    "color": "white",
+    "className": "job-card-white job-card"
+  },
+  {
+    "type": "card ad2",
+    "image": "/src/assets/images/tropical-nomad.webp",
+    "title": "Unlock your remote career potential with Remote OK Premium",
+    "description": " Get exclusive access and be the first to apply to",
+    "bold_text_job": "100,000+ remote jobs",
+    "bold_text_conpany": "10,000+ top companies",
+    "rating": "★★★★★",
+    "review": "4.8/5 from 10,000+ reviews",
+    "text_button": "Get instant access"
+  },
+  {
+    "title": "Senior Facial Character",
+    "company": "Insomniac Games",
+    "new": true,
+    "location": "United States",
+    "salary": "💰 Upgrade to Premium to see...",
+    "image": "/src/assets/images/logo-company.webp",
+    "verified": false,
+    "tags": ["Embedded", "System", "Technical"],
+    "duration": "1d",
+    "color": "white",
+    "className": "job-card-white job-card"
+  },
+  {
+    "title": "Social Media Video Create Intern",
+    "company": "Insomniac",
+    "new": true,
+    "location": "United States",
+    "salary": "💰 Upgrade to Premium to see...",
+    "image": "/src/assets/images/logo-company.webp",
+    "verified": false,
+    "tags": ["3d", "Support", "Animation"],
+    "duration": "3d",
+    "color": "white",
+    "className": "job-card-white job-card"
+  },
+  {
+    "title": "Senior Security Engineer",
+    "company": "Nansen.ai",
+    "new": true,
+    "location": "🌏 Probably worldwide",
+    "salary": "💰 Upgrade to Premium to see...",
+    "image": "/src/assets/images/logo-company-nansen.webp",
+    "verified": false,
+    "tags": [" Security", "Design", "Support"],
+    "duration": "2d",
+    "color": "white",
+    "className": "job-card-white job-card"
+  },
+  {
+    "title": "Senior 3D Artist Monopoly GO",
+    "company": "Scopely",
+    "new": true,
+    "location": "🌏 Probably worldwide",
+    "salary": "💰 Upgrade to Premium to see...",
+    "image": "/src/assets/images/Scoperly-logo.webp",
+    "verified": false,
+    "tags": [" Security", "Design", "Support"],
+    "duration": "2d",
+    "color": "white",
+    "className": "job-card-white job-card"
+  },
+  {
+    "title": "Senior User Experience Designer",
+    "company": "Virtru",
+    "new": true,
+    "location": "🌏 Probably worldwide",
+    "salary": "💰 Upgrade to Premium to see...",
+    "image": "/src/assets/images/virtru-logo.webp",
+    "verified": false,
+    "tags": [" Security", "Design", "UX"],
+    "duration": "2d",
+    "color": "white",
+    "className": "job-card-white job-card"
+  }
+
+]

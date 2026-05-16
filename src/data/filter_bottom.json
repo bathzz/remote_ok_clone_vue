@@ -1,0 +1,34 @@
+[
+  {
+    "icon": "🎧",
+    "text": "Support"
+  },
+  { 
+    "icon": "🤓", 
+    "text": "Engineer" 
+  },
+  { 
+    "icon": "🤓", 
+    "text": "Software" 
+  },
+  { 
+    "icon": "👵", 
+    "text": "Senior" 
+  },
+  { 
+    "icon": "🛠", 
+    "text": "Technical" 
+  },
+  { 
+    "icon": "💼", 
+    "text": "Management" 
+  },
+  { 
+    "icon": "🚀", 
+    "text": "Growth" 
+  },
+  { 
+    "icon": "👩", 
+    "text": "Lead" 
+  }
+]

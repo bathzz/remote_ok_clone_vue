@@ -1,0 +1,61 @@
+[
+    {
+        "checked": true,
+        "text": "Show my ⭐️ company logo besides my post",
+        "price": "+$44",
+        "views": "2X MORE VIEWS"
+    },
+    {
+        "checked": true,
+        "text": "Email blast my job post to 📮2,308,041 remote candidates",
+        "price": "+$89",
+        "views": "3X MORE VIEWS"
+    },
+    {
+        "checked": true,
+        "text": "Get auto matched with suitable applicants from our",
+        "link": {
+            "label": "directory of remote workers",
+            "href": "#"
+        }
+    },
+    {
+        "checked": true,
+        "text": "Create a QR-code short link for your post like",
+        "link": {
+            "label": "rok.co/d2",
+            "href": "#"
+        },
+        "price": "+$44"
+    },
+    {
+        "checked": true,
+        "text": "Highlight your post in ⚠️ yellow",
+        "price": "+$44",
+        "views": "2X MORE VIEWS"
+    },
+    {
+        "checked": false,
+        "text": "Sticky your post so it stays on 📌 top of the frontpage for ⏰ 24 hours",
+        "price": "+$89",
+        "views": "2X MORE VIEWS"
+    },
+    {
+        "checked": false,
+        "text": "Sticky your post so it stays on 📌 top of the frontpage for 🗓 1 entire week",
+        "price": "+$179",
+        "views": "6X MORE VIEWS"
+    },
+    {
+        "checked": false,
+        "text": "Sticky your post so it stays on 📌 top of the frontpage for 🗓 1 entire week",
+        "price": "+$537",
+        "views": "6X MORE VIEWS"
+    },
+    {
+        "checked": false,
+        "text": "Geolock your post for people only in the location it's restricted to above and block applicants from elsewhere",
+        "price": "+$89",
+        "views": "6X MORE VIEWS"
+    }
+]

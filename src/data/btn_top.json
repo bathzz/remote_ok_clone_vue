@@ -1,0 +1,17 @@
+[
+  {
+    "text": "Health insurance",
+    "className": "btn-health btn",
+    "path": "/health-insurance"
+  },
+  {
+    "text": "Post a job →",
+    "className": "btn-post-job btn",
+    "path": "/postJob"
+  },
+  {
+    "text": "Log in",
+    "className": "btn-login btn",
+    "path": "/login"
+  }
+]

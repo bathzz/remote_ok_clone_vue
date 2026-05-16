@@ -1,0 +1,113 @@
+[
+  {
+    "id": 1,
+    "name": "Edwin",
+    "position": "OpenAI",
+    "company": "DevRel at",
+    "imgProfile": "/src/assets/images/edwin-stripe-3.webp",
+    "imgProfileAlt": "picture sara",
+    "logo": "/src/assets/images/green-logo.webp",
+    "logoAlt": "logo green",
+    "description": "\"<mark>The response has been amazing! A lotttt of applicants.</mark> Thank you, and everything Remote OK did, to help with this!\""
+  },
+  {
+    "id": 2,
+    "name": "Sara",
+    "position": "Recruitment",
+    "company": "Komoot",
+    "imgProfile": "/src/assets/images/sara-komoot-2.jpg",
+    "imgProfileAlt": "picture sara",
+    "logo": "/src/assets/images/green-logo.webp",
+    "logoAlt": "logo green",
+    "description": "\"Remote OK has been <mark>an essential platform</mark> for attracting great talent to our remote-first company\""
+  },
+  {
+    "id": 3,
+    "name": "Andy",
+    "position": "CEO",
+    "company": "Tettra",
+    "imgProfile": "/src/assets/images/andy-tettra.webp",
+    "imgProfileAlt": "picture andy",
+    "logo": "/src/assets/images/logo-pink.webp",
+    "logoAlt": "logo pink",
+    "description": "\"I want to say that <mark>having 1,500 applicants to sort through</mark> is a good problem to have and thanks to y'all for making that happen\""
+  },
+  {
+    "id": 4,
+    "name": "Tris",
+    "position": "Global Sourcing Lead",
+    "company": "Aula Education",
+    "imgProfile": "/src/assets/images/tris-aula.webp",
+    "imgProfileAlt": "picture tris",
+    "logo": null,
+    "logoAlt": null,
+    "description": "\"FYI - <mark>We are loving the performance of the position ads</mark>, we have had so many great applicants. Thank you for your great work on building this position board :)\""
+  },
+  {
+    "id": 5,
+    "name": "Zsolt",
+    "position": "Founder & CEO",
+    "company": "PingPong",
+    "imgProfile": "/src/assets/images/zsolt.webp",
+    "imgProfileAlt": "picture zsolt",
+    "logo": "/src/assets/images/zsolt.webp",
+    "logoAlt": "picture zsolt",
+    "description": "\"I love the site, I tried so many different position sites and <mark>Remote OK is by far the best to deliver</mark>\""
+  },
+  {
+    "id": 6,
+    "name": "Baptiste",
+    "position": "Founder & CEO",
+    "company": "Crisp Chat",
+    "imgProfile": "/src/assets/images/baptiste-crisp.webp",
+    "imgProfileAlt": "picture baptiste",
+    "logo": null,
+    "logoAlt": null,
+    "description": "\"We super like Remote OK. <mark>We had around 100 applicants</mark> for our previous position post, so we are doing a new one :)\""
+  },
+  {
+    "id": 7,
+    "name": "Ken",
+    "position": "CEO",
+    "company": "Savvy",
+    "imgProfile": "/src/assets/images/ken-savvy.webp",
+    "imgProfileAlt": "picture ken",
+    "logo": null,
+    "logoAlt": null,
+    "description": "\"Awesome, you rock! <mark>Your customer support is a perfect example of why I stick with your site</mark> as our go-to position board...\""
+  },
+  {
+    "id": 8,
+    "name": "Peter",
+    "position": "COO",
+    "company": "KISSPatent",
+    "imgProfile": "/src/assets/images/peter-benei.webp",
+    "imgProfileAlt": "picture peter",
+    "logo": null,
+    "logoAlt": null,
+    "description": "Hey Pieter, just a quick shout out to your amazing stuff at Remote OK - we posted 2 positions in the recent month now, and a quick feedback on the applicants: we not just getting a ton of them, but <mark>people coming from Remote OK are much much much more valid and higher quality</mark> compared to people coming from LinkedIn, Angel, VirtualVocations, Remotive, or Indeed, as we posted our positions there too. So big fan of Remote OK, the last position was only posted there. Thanks for the good stuff!"
+  },
+  {
+    "id": 9,
+    "name": "Alex",
+    "position": "Global Sourcing Strategist",
+    "company": "Crossover",
+    "imgProfile": "/src/assets/images/crossover.webp",
+    "imgProfileAlt": "picture crossover",
+    "logo": null,
+    "logoAlt": null,
+    "description": "\"Thank you for the collaboration, it was a pleasure working with you and with Remote OK. It was <mark>the best position board targeted at remote professionals in terms of results</mark>.\""
+  },
+  {
+    "id": 10,
+    "name": "Pieter Levels",
+    "position": "Solofounder",
+    "company": "Remote OK",
+    "imgProfile": "/src/assets/images/peiter.webp",
+    "imgProfileAlt": "picture pieter",
+    "logo": null,
+    "logoAlt": null,
+    "description": "👋 Hi! I'm the maker of Remote OK and other sites related to remote work such as <a href='#'>Nomads.com</a>. Remote OK isn't a big team, it's actually just a one-man operation which is me on a laptop somewhere in the world. I built Remote OK to help 🚀 accelerate the revolution that is remote work (and pay my rent and coffee). My site has now become the <a href='#'>#1 remote position platform</a> in the world!",
+    "description2": " Remote work gives people more flexibility in their daily lives, and lets employers hire the 🏆 best talent regardless of where they are located in the 🌍 world. That's the most significant change to work since the industrial revolution, and that's why I make this site."
+  }
+]

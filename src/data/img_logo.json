@@ -1,0 +1,64 @@
+{
+  "header_links": [
+    "👩‍💻 Join Remote OK",
+    "👋 Log in"
+  ],
+  "sections": [
+    {
+      "title": "GENERAL",
+      "data_left": [
+        "Frontpage",
+        "🌗 Dark mode",
+        "🚨 Post a job"
+      ],
+      "data_right": [
+        "🏝 Remote jobs",
+        "👩‍💻 Hire remote workers",
+        "⭐️ Go premium"
+      ]
+    },
+    {
+      "title": "TOP JOBS",
+      "data_left": [
+        "🦾 AI Jobs",
+        "🌎 Distributed team",
+        "🤓 Engineer jobs",
+        "👵 Senior jobs",
+        "💼 Management jobs",
+        "🤓 Engineering jobs"
+      ],
+      "data_right": [
+        "⏰ Async jobs",
+        "🎧 Support jobs",
+        "🤓 Software jobs",
+        "🛠 Technical jobs",
+        "🚀 Growth jobs",
+        "🤓 Engineering jobs"
+      ]
+    },
+    {
+      "title": "COMPANIES",
+      "data_left": [
+        "🚨 Post a remote job",
+        "🏷 Ask for a discount",
+        "Health insurance"
+      ],
+      "data_right": [
+        "📦 Buy a job bundle",
+        "Health insurance",
+        "👵 Senior jobs"
+      ]
+    },
+    {
+      "title": "FEED",
+      "data_left": [
+        "🛠 Remote Jobs API",
+        "🪓 JSON feed"
+      ],
+      "data_right": [
+        "🪚 RSS feed",
+        "Safe for work mode"
+      ]
+    }
+  ]
+}

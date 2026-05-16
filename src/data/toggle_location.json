@@ -1,0 +1,33 @@
+[
+  {
+    "title": "REGIONS",
+    "items": [
+      "🌍 Worldwide",
+      "🏔 North America",
+      "💃 Latin America",
+      "🇪🇺 Europe",
+      "🦁 Africa",
+      "🕌 Middle East",
+      "⛩ Asia",
+      "🌊 Oceania"
+    ]
+  },
+  {
+    "title": "COUNTIES",
+    "items": [
+      "US United States",
+      "CA Canada",
+      "GB United Kingdom",
+      "AU Australia",
+      "NZ New Zealand",
+      "IN India",
+      "PT Portugal",
+      "DE Germany",
+      "SG Singapore",
+      "FR France",
+      "HK Hong Kong",
+      "BR Brazil",
+      "GR Greece"
+    ]
+  }
+]

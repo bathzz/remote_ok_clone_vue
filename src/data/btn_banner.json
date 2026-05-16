@@ -1,0 +1,12 @@
+[
+  {
+    "text": "Post a remote job →",
+    "className": "btn-remote btn",
+    "path":"/postJob"
+  },
+  {
+    "text": "Hide this",
+    "className": "btn-hide btn",
+    "path": "#"
+  }
+] 

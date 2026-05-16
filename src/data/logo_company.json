@@ -1,0 +1,77 @@
+[
+  {
+    "id": "1",
+    "img": "/src/assets/images/aws.webp",
+    "alt": "logo aws"
+  },
+  {
+    "id": "2",
+    "img": "/src/assets/images/espn.svg",
+    "alt": "logo espn"
+  },
+  {
+    "id": "3",
+    "img": "/src/assets/images/ibm.webp",
+    "alt": "logo ibm"
+  },
+  {
+    "id": "4",
+    "img": "/src/assets/images/microsoft.webp",
+    "alt": "logo microsoft"
+  },
+  {
+    "id": "5",
+    "img": "/src/assets/images/scale-ai.webp",
+    "alt": "logo scale-ai"
+  },
+  {
+    "id": "6",
+    "img": "/src/assets/images/ycombinator.png",
+    "alt": "logo ycombinator"
+  },
+  {
+    "id": "7",
+    "img": "/src/assets/images/github.webp",
+    "alt": "logo github"
+  },
+  {
+    "id": "8",
+    "img": "/src/assets/images/posthog.webp",
+    "alt": "logo posthog"
+  },
+  {
+    "id": "9",
+    "img": "/src/assets/images/mozilla.png",
+    "alt": "logo mozilla"
+  },
+  {
+    "id": "10",
+    "img": "/src/assets/images/stripe.png",
+    "alt": "logo stripe"
+  },
+  {
+    "id": "11",
+    "img": "/src/assets/images/cloudflare.webp",
+    "alt": "ogo cloudflare"
+  },
+  {
+    "id": "12",
+    "img": "/src/assets/images/shopify.webp",
+    "alt": "logo shopify"
+  },
+  {
+    "id": "13",
+    "img": "/src/assets/images/godaddy.webp",
+    "alt": "logo godaddy"
+  },
+  {
+    "id": "14",
+    "img": "/src/assets/images/easyjet.webp",
+    "alt": "logo easyjet"
+  },
+  {
+    "id": "15",
+    "img": "/src/assets/images/indeed.webp",
+    "alt": "logo indeed"
+  }
+]
